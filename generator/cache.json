@@ -1532,6 +1532,16 @@
                 "url": "https://api.github.com/repos/duckietown/compose-pkg-duckietown-duckiedrone/git/refs/tags/v2.2.1"
             },
             {
+                "node_id": "MDM6UmVmMzEwNDQxNzAzOnJlZnMvdGFncy92Mi4yLjEw",
+                "object": {
+                    "sha": "82ca0cc2e1d7311636853e97c77eb9b9bc4d4cd2",
+                    "type": "tag",
+                    "url": "https://api.github.com/repos/duckietown/compose-pkg-duckietown-duckiedrone/git/tags/82ca0cc2e1d7311636853e97c77eb9b9bc4d4cd2"
+                },
+                "ref": "refs/tags/v2.2.10",
+                "url": "https://api.github.com/repos/duckietown/compose-pkg-duckietown-duckiedrone/git/refs/tags/v2.2.10"
+            },
+            {
                 "node_id": "MDM6UmVmMzEwNDQxNzAzOnJlZnMvdGFncy92Mi4yLjI=",
                 "object": {
                     "sha": "392e04865b8f263391452f9fcee0ae6b89a8e162",
@@ -1612,7 +1622,7 @@
                 "url": "https://api.github.com/repos/duckietown/compose-pkg-duckietown-duckiedrone/git/refs/tags/v2.2.9"
             }
         ],
-        "ETag": "W/\"674d1d69499884e93a11e49ae31ffc412139539d88b0ffe8899d45edca86783b\""
+        "ETag": "W/\"9b7b281839038bfa131b83dada170c406f45805f0b3d432c4b4a4f7f30e826ae\""
     },
     "duckietown_ros": {
         "Content": [

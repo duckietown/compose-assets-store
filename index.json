@@ -1583,6 +1583,17 @@
                         "ros"
                     ]
                 },
+                "v2.2.10": {
+                    "compatibility": {
+                        "compose": {
+                            "maximum": "v2.0.0",
+                            "minimum": "v1.0.0"
+                        }
+                    },
+                    "dependencies": [
+                        "ros"
+                    ]
+                },
                 "v2.2.2": {
                     "compatibility": {
                         "compose": {
